@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>幸田時計店｜修理・電池交換／カフェ｜福岡・博多 住吉</title>
+  <meta name="description" content="明治20年創業の時計店．電池交換・オーバーホール・ベルト調整などの時計修理と，カフェを併設した新しい空間です．福岡市博多区住吉3丁目5−13．" />
+  <meta name="format-detection" content="telephone=no" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="幸田時計店｜修理・電池交換／カフェ" />
+  <meta property="og:description" content="明治20年創業の時計店．博多祇園山笠の時計係としても知られる老舗が，カフェを併設してリニューアル．" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="幸田時計店｜修理・電池交換／カフェ" />
+  <meta name="twitter:description" content="時計修理とカフェの空間．福岡市博多区住吉3丁目5−13．" />
+  <meta name="theme-color" content="#0a3d66" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%E5%B9%B8%3C/text%3E%3C/svg%3E" />
+  
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #0f1a2b;
+      --ink: #e6edf6;
+      --muted: #a5b4c7;
+      --accent: #0a3d66; /* ユーザー既定カラーに合わせた濃紺 */
+      --accent-2: #2f6ea5;
+      --line: rgba(255,255,255,.08);
+      --success: #12b886;
+    }
+    html, body { height: 100%; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Roboto, "Yu Gothic", "Meiryo", sans-serif; background: radial-gradient(1200px 800px at 10% -20%, rgba(47,110,165,.15), transparent 60%), radial-gradient(1000px 700px at 120% 10%, rgba(18,184,134,.12), transparent 60%), var(--bg); color: var(--ink); letter-spacing: .01em; }
+    a { color: #c2e0ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1100px, 92vw); margin: 0 auto; }
+    header { position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(160%) blur(8px); background: linear-gradient(180deg, rgba(11,18,32,.9), rgba(11,18,32,.6)); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; gap: 12px; align-items: center; }
+    .logo { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); display: grid; place-items: center; font-weight: 800; }
+    .logo span { font-feature-settings: "palt" 1; }
+    .brand h1 { font-size: clamp(18px, 2.5vw, 22px); margin: 0; letter-spacing: .08em; }
+    nav ul { display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; }
+    nav a { color: var(--ink); opacity: .85; }
+    nav a:hover { opacity: 1; }
+    .cta { display: inline-block; padding: 10px 14px; border-radius: 12px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: white; box-shadow: 0 10px 24px rgba(10,61,102,.25); font-weight: 600; }
+    .cta:hover { filter: brightness(1.08); text-decoration: none; }
+
+    /* Hero */
+    .hero { position: relative; padding: clamp(56px, 11vw, 100px) 0; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; }
+    .hero h2 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 12px; line-height: 1.2; }
+    .hero p { margin: 0 0 24px; color: var(--muted); font-size: clamp(14px, 2vw, 16px); }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.008)); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+    .glow { position: absolute; inset: -10% -10% auto auto; width: 400px; height: 400px; border-radius: 1000px; background: radial-gradient(closest-side, rgba(47,110,165,.35), transparent 70%); filter: blur(20px); z-index: -1; }
+    .hero-illus { aspect-ratio: 1/1; border-radius: 20px; background:
+      radial-gradient(200px 160px at 70% 20%, rgba(47,110,165,.2), transparent 70%),
+      radial-gradient(220px 180px at 20% 80%, rgba(18,184,134,.18), transparent 70%),
+      linear-gradient(160deg, #0b1525, #0d1b2f 60%);
+      position: relative; overflow: hidden; border: 1px solid var(--line);
+    }
+    .dial { position: absolute; inset: 10% 10% auto auto; width: 60%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255,255,255,.08); background:
+      radial-gradient(closest-side, rgba(255,255,255,.05), transparent 70%);
+    }
+    .hand { position: absolute; left: 50%; top: 50%; width: 2px; height: 36%; background: #cde7ff; transform-origin: bottom center; border-radius: 2px; }
+    .hand.min { transform: translate(-50%, -100%) rotate(20deg); opacity: .9; }
+    .hand.hour { height: 26%; transform: translate(-50%, -100%) rotate(300deg); opacity: .8; }
+    .markers { position: absolute; inset: 12% 12%; border: 1px dashed rgba(255,255,255,.08); border-radius: 50%; }
+
+    /* Sections */
+    section { padding: clamp(44px, 8vw, 80px) 0; }
+    h3 { font-size: clamp(20px, 3vw, 28px); margin: 0 0 18px; }
+    .lead { color: var(--muted); margin-top: 6px; }
+
+    .grid { display: grid; gap: 18px; }
+    .grid.cols-2 { grid-template-columns: 1fr; }
+    @media (min-width: 900px) { .grid.cols-2 { grid-template-columns: 1fr 1fr; } }
+
+    .list { display: grid; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
+    .list li { display: flex; gap: 10px; align-items: flex-start; }
+    .list .dot { width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 4px rgba(18,184,134,.12); }
+
+    /* Info cards */
+    .info { display: grid; gap: 16px; grid-template-columns: 1fr; }
+    @media (min-width: 800px) { .info { grid-template-columns: repeat(3, 1fr); } }
+    .stat { padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.005)); }
+    .stat .k { font-size: 20px; font-weight: 700; }
+    .stat .v { color: var(--muted); font-size: 14px; margin-top: 6px; }
+
+    /* Access */
+    .access { display: grid; gap: 18px; grid-template-columns: 1fr; }
+    @media (min-width: 1000px) { .access { grid-template-columns: 1.1fr .9fr; } }
+    .map { width: 100%; aspect-ratio: 16/10; border: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 24px rgba(0,0,0,.18); }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--line); background: rgba(0,0,0,.3); }
+    .foot { display: grid; gap: 16px; grid-template-columns: 1fr; padding: 24px 0; }
+    @media (min-width: 900px) { .foot { grid-template-columns: 1.4fr 1fr; } }
+    .copy { color: var(--muted); font-size: 12px; }
+
+    /* Simple utilities */
+    .muted { color: var(--muted); }
+    .pill { display: inline-flex; align-items: center; gap: .5em; padding: .45em .8em; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.04); font-size: 12px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .gap-8 { gap: 8px; }
+    .mt-8 { margin-top: 8px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .center { text-align: center; }
+  </style>
+  
+  <!-- Schema.org / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "幸田時計店",
+    "description": "明治20年創業の時計店．電池交換・オーバーホール・ベルト調整などの時計修理と，カフェを併設．",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "住吉3丁目5-13",
+      "addressLocality": "福岡市博多区",
+      "postalCode": "812-0018",
+      "addressRegion": "福岡県",
+      "addressCountry": "JP"
+    },
+    "geo": {"@type": "GeoCoordinates", "latitude": 33.584492, "longitude": 130.412236},
+    "telephone": "+81-92-281-4922",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "12:00",
+      "closes": "18:00"
+    }],
+    "sameAs": ["https://www.instagram.com/koudatokeiten/"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"><span>幸</span></div>
+        <h1>幸田時計店</h1>
+      </div>
+      <nav aria-label="主要ナビゲーション">
+        <ul>
+          <li><a href="#top">トップ</a></li>
+          <li><a href="#menu">カフェ</a></li>
+          <li><a href="#repair">時計修理</a></li>
+          <li><a href="#guide">ご案内</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a class="cta" href="https://www.instagram.com/koudatokeiten/" target="_blank" rel="noopener">Instagramへ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div>
+          <span class="pill">明治20年創業／住吉</span>
+          <h2>時計と珈琲が出会う場所．<br />博多祇園山笠の時間も刻む老舗です．</h2>
+          <p>電池交換やオーバーホールなどの時計修理のほか，具だくさんタマゴサンドやシフォンケーキが人気のカフェを併設しています．営業時間は原則12:00〜18:00です（変更の場合はInstagramでお知らせします）．</p>
+          <div class="row mt-16">
+            <a class="cta" href="tel:0922814922" aria-label="電話する">電話する：092-281-4922</a>
+            <a class="pill" href="https://maps.google.com/?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%893%E4%B8%815-13" target="_blank" rel="noopener">地図で見る</a>
+          </div>
+          <p class="lead mt-8">住所：福岡県福岡市博多区住吉3丁目5−13／Pなし．</p>
+        </div>
+        <div class="hero-illus" aria-hidden="true">
+          <div class="dial"></div>
+          <div class="markers"></div>
+          <div class="hand hour"></div>
+          <div class="hand min"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide">
+      <div class="container grid cols-2">
+        <div class="card">
+          <h3>幸田時計店について</h3>
+          <p class="muted">明治20年創業の時計店です．博多祇園山笠の「時計係」として時間計測を担ってきました．古い道具や看板が残るレトロな空間で，時計のご相談と，珈琲・軽食をお楽しみいただけます．</p>
+          <ul class="list mt-16">
+            <li><span class="dot"></span><span>創業：明治20年（1887年）．四代にわたる地域の時計屋です．</span></li>
+            <li><span class="dot"></span><span>祇園山笠ゆかりの店として，祭の計時に関わってきました．</span></li>
+            <li><span class="dot"></span><span>カフェ併設で，シフォンケーキやサンドが人気です．</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>お知らせ</h3>
+          <p class="muted">最新情報や臨時の営業時間変更はInstagramでご案内します．時計修理の受付状況もあわせてご確認ください．</p>
+          <div class="row mt-16">
+            <a class="cta" href="https://www.instagram.com/koudatokeiten/" target="_blank" rel="noopener">Instagramを見る</a>
+            <a class="pill" href="mailto:info@example.com">メールで問い合わせ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <h3>カフェメニュー（例）</h3>
+        <p class="lead">季節や仕入れで内容が変わります．最新は店頭またはInstagramでご確認ください．</p>
+        <div class="grid cols-2 mt-16">
+          <div class="card">
+            <h4 style="margin:0 0 8px; font-size:18px;">サンド・軽食</h4>
+            <ul class="list">
+              <li><span class="dot"></span><span>具だくさんタマゴサンド</span></li>
+              <li><span class="dot"></span><span>豚しゃぶポケパン</span></li>
+              <li><span class="dot"></span><span>やわらかモツ鍋（準備中）</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4 style="margin:0 0 8px; font-size:18px;">スイーツ・ドリンク</h4>
+            <ul class="list">
+              <li><span class="dot"></span><span>シフォンケーキ</span></li>
+              <li><span class="dot"></span><span>コーヒー／カフェラテ</span></li>
+              <li><span class="dot"></span><span>季節のドリンク</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="repair">
+      <div class="container">
+        <h3>時計修理・サービス</h3>
+        <p class="lead">電池交換，サイズ調整，オーバーホールなど，お気軽にご相談ください．ブランドや状態により対応可否や納期・料金が変わります．</p>
+        <div class="info mt-16">
+          <div class="stat"><div class="k">電池交換</div><div class="v">一般的なクォーツ腕時計の電池交換．防水検査は別途．</div></div>
+          <div class="stat"><div class="k">ベルト調整</div><div class="v">コマ詰め・穴あけ・革ベルト交換など．</div></div>
+          <div class="stat"><div class="k">オーバーホール</div><div class="v">機械式・クォーツの分解清掃．お見積り後の作業となります．</div></div>
+        </div>
+        <p class="muted mt-16">※ 現在の受付状況はInstagramでご確認ください．複雑機構やアンティークはお時間をいただく場合があります．</p>
+      </div>
+    </section>
+
+    <section id="access">
+      <div class="container access">
+        <div>
+          <h3>アクセス</h3>
+          <p class="lead">福岡県福岡市博多区住吉3丁目5−13，住吉神社そば．渡辺通駅から徒歩圏です．駐車場はございません．</p>
+          <div class="row mt-16 gap-8">
+            <span class="pill">営業時間：12:00〜18:00（変更あり）</span>
+            <span class="pill">定休日：不定休</span>
+          </div>
+          <div class="row mt-16">
+            <a class="cta" href="https://maps.google.com/?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%893%E4%B8%815-13" target="_blank" rel="noopener">Googleマップで開く</a>
+            <a class="pill" href="tel:0922814922">電話：092-281-4922</a>
+          </div>
+        </div>
+        <div>
+          <iframe class="map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%BD%8F%E5%90%893%E4%B8%815-13&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container center">
+        <h3>最新情報はInstagramで．</h3>
+        <p class="lead">営業日やメニュー，時計修理の受付状況は，Instagramをご確認ください．</p>
+        <a class="cta" href="https://www.instagram.com/koudatokeiten/" target="_blank" rel="noopener">@koudatokeiten を見る</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"><span>幸</span></div>
+          <h1>幸田時計店</h1>
+        </div>
+        <p class="muted mt-16">〒812-0018 福岡県福岡市博多区住吉3丁目5−13．電話 092-281-4922．営業時間 12:00〜18:00（変更あり）．</p>
+        <p class="copy">&copy; <span id="y"></span> Koda Tokeiten．All rights reserved．</p>
+      </div>
+      <div>
+        <h4 style="margin:0 0 10px;">クイックリンク</h4>
+        <ul class="list">
+          <li><span class="dot"></span><a href="#repair">時計修理のご相談</a></li>
+          <li><span class="dot"></span><a href="#menu">カフェメニュー</a></li>
+          <li><span class="dot"></span><a href="#access">アクセス</a></li>
+          <li><span class="dot"></span><a href="https://www.instagram.com/koudatokeiten/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 年号の自動更新
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
